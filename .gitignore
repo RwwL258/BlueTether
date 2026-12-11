@@ -1,0 +1,11 @@
+# Compiled binary & local runtime files
+BlueTether.exe
+*.log
+config.ini
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.user
+*.suo
+.vs/
